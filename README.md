@@ -11,36 +11,29 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+PROCEDURE
+1. Open Autodesk Fusion 360, create a new design and set the units to millimetres (mm).
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+2. Create the main rectangular body using a sketch with the required dimensions of 40 mm width and 32 mm height.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Extrude the rectangular body to form the main block and maintain the overall body length as per the given 84 mm dimension.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+4. Create the fork-shaped extensions on one side of the body by sketching two parallel supporting sections with a central gap of 11 mm.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5. Form the rounded ends of both fork sections using the required curved profile shown in the engineering drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+6. Create circular holes of Ø16 mm on both fork sections and position their centres at 16 mm from the bottom edge.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7. Create the cylindrical pin on the opposite side of the main body using a circular sketch and extrude it along the horizontal direction.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+8. Maintain the pin alignment with the central axis of the fork holes and ensure that the overall length matches the given 84 mm dimension.
 
-7.	Use extrude option to convert 3D model from sketch
+9. Check the dimensions, spacing and alignment of all features. Join the required sections to complete the clevis bracket model.
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+10. Save the completed design and generate the front, top, side and isometric views using the Drawing workspace in Fusion 360.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
-
-## OUTPUT:
+<img width="1001" height="650" alt="3 1 sketch" src="https://github.com/user-attachments/assets/d9c0a6b3-9e3d-4385-8283-a39add848dd1" />
+<img width="1016" height="715" alt="3 1 a3" src="https://github.com/user-attachments/assets/9d19881d-204f-4971-a4aa-e85dc30324d3" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
